@@ -1,5 +1,5 @@
 # Hi, I'm Chandrajit Saha
-**A passionate Full-Stack Developer from India**
+**A Full-Stack AI Engineer from India**
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Chandrajit06&label=Profile%20views&color=0e75b6&style=flat" alt="Chandrajit06" /> </p>
 
